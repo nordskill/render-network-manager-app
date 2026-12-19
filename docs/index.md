@@ -13,6 +13,7 @@
 
 - [Instant Download Manager](instant_download_help.md)
 - [Instant Download Location](instant_download_location.md)
+- [Ask Where to Save Each Instant Download](settings_ask_for_instant_download_location.md)
 
 ## Render Cost Calculator
 
@@ -37,6 +38,7 @@
 - [OB Score](settings_ob_score.md)
 - [Focus on App When Job Starts via API](settings_focus_on_job_api.md)
 - [Default Download Location](settings_default_download_location.md)
+- [Ask Where to Save Each Instant Download](settings_ask_for_instant_download_location.md)
 - [Use Staging Folder for Downloads](settings_downloads_use_staging_folder.md)
 - [Create Job Folder](settings_create_job_folder.md)
 - [Smart Folders](settings_smart_folders.md)
