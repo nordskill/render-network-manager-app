@@ -8,6 +8,6 @@ Click the folder icon or type the full path. This field stays in sync with the [
 
 ## Choose a folder for one download
 
-If you want to save just one set of frames somewhere else, leave the default as it is. With [Ask where to save each instant download](settings_ask_for_instant_download_location.md) enabled, you can choose a different folder when you start the download.
+If you want to save just one set of frames somewhere else, leave the default as it is. With [Ask where to save each download](settings_ask_for_instant_download_location.md) enabled, you can choose a different folder when you start the download.
 
 ![Instant download location](images/ui/Download%20Location.png)

@@ -1,4 +1,4 @@
-# Ask Where to Save Each Instant Download
+# Ask Where to Save Each Download
 
 By default, the [Instant Download Manager](instant_download_help.md) asks where to save your frames before each download. This is handy if you keep the renders for each project in a different folder.
 
@@ -14,8 +14,8 @@ When you paste links or start a download from the Render Network website, you ch
 
 ## If you always use the same folder
 
-Uncheck **Ask where to save each instant download** in the window above or in **Settings > Downloads**. The checkbox updates in both places right away. The app remembers your choice even if you click **Cancel**.
+Uncheck **Ask where to save each download** in the window above or in **Settings > Downloads**. This setting applies only to Instant Downloads. It stays in sync in both places, even if you click **Cancel**.
 
-Future Instant Downloads go straight to your default folder. To have the app ask again, turn the option back on in **Settings > Downloads**.
+In the download window, a message confirms that future Instant Downloads will go to your default folder. The current job keeps the folder you chose. To have the app ask again, turn the option back on in **Settings > Downloads**.
 
-![Ask where to save each instant download in Settings](images/settings/Ask%20Where%20to%20Save%20Each%20Instant%20Download.png)
+![Ask where to save each download in Settings](images/settings/Ask%20Where%20to%20Save%20Each%20Download.png)
