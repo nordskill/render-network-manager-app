@@ -6,9 +6,9 @@ By default, the [Instant Download Manager](instant_download_help.md) asks where 
 
 ## How it works
 
-The app suggests your [default download location](settings_default_download_location.md). To save the frames somewhere else, click the folder icon or type the full path, then click **Download**. The app uses that folder for this download and any retries. Your default stays the same.
+When you paste links or start a download from the Render Network website, you choose a download folder for the job's frames. If you select or drop several TXT or CSV files into the app, you can choose a folder for each file.
 
-When you paste links or start a download from the Render Network website, you choose one folder for all the frames. If you select or drop several TXT or CSV files into the app, you can choose a folder for each file. **Cancel** skips only the current download.
+By default the app suggests your [default download location](settings_default_download_location.md). To save the frames somewhere else, click the folder icon or type the full path, then click **Download**. The app uses that folder for the current job download and any of its retries. Your default download location stays the same.
 
 ![Choose a folder for the current Instant Download](images/ui/Choose%20Download%20Location.png)
 
